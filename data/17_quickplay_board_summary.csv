@@ -1,0 +1,4 @@
+board	players_any_event	starters	completers	failers	starts	completions	failures	retries	resets	fail_events_per_100_starts	complete_events_per_100_starts	starts_per_starter
+L	892	892	397	532	44501	10344	23336	2290	5853	52.4	23.2	49.9
+M	786	786	467	461	37290	13984	13784	2149	3984	37	37.5	47.4
+S	9239	9212	5007	5624	441639	166760	99915	25500	112441	22.6	37.8	47.9

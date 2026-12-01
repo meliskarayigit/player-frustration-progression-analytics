@@ -1,0 +1,4 @@
+board	players	total_fails	median_fails_per_player	mean_fails_per_player	max_fails_one_player	top1pct_share_of_fails	top10pct_share_of_fails
+L	892	23336	1	26.2	6435	69.3	92.5
+M	786	13784	1	17.5	1943	53.6	90
+S	9231	99915	1	10.8	4414	53.9	85.6
